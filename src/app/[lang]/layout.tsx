@@ -38,9 +38,6 @@ export async function generateMetadata({
     title: "Williams Mata",
     description,
     metadataBase: baseUrl,
-    icons: {
-      icon: new URL("/icon.svg", baseUrl).toString(),
-    },
     alternates: {
       canonical: `/${lang}`,
       languages: {

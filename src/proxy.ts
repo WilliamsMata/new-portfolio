@@ -33,6 +33,7 @@ function handleLocaleProxy(request: NextRequest) {
     "/icons",
     "/projects",
     "/resources",
+    "/icon.svg",
     "/favicon.ico",
     "/favicon.png",
     "/apple-touch-icon.png",
@@ -75,6 +76,6 @@ export function proxy(request: NextRequest) {
 export const config = {
   // Matcher ignoring `/_next/` and `/api/`
   matcher: [
-    "/((?!api|_next/static|_next/image|favicon.ico|sitemap.xml|robots.txt|manifest.webmanifest).*)",
+    "/((?!api|_next/static|_next/image|icon.svg|favicon.ico|sitemap.xml|robots.txt|manifest.webmanifest).*)",
   ],
 };
