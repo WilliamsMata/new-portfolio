@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "description": "Senior Software & AI Product Engineer shipping multimodal GenAI pipelines (image, video, voice, RAG), resilient backends, and mobile-first interfaces."
+    "description": "Software & AI Product Engineer building web and mobile apps, reliable backends, and practical AI tools."
   },
   "header": {
     "home": "Home",
@@ -18,12 +18,12 @@
   },
   "hero": {
     "title": {
-      "developer": "Senior Software & AI Product Engineer"
+      "developer": "Software & AI Product Engineer"
     },
     "description": {
-      "first": "I ship production AI products with",
-      "highlight": "multimodal orchestration, FinOps cost control, and adaptive UX,",
-      "second": "backed by clean, decoupled software architecture."
+      "first": "I build web, mobile, and AI products focused on",
+      "highlight": "great user experience, reliable code, and sensible costs,",
+      "second": "made to work smoothly in everyday use."
     },
     "resume": {
       "title": "Download CV",
@@ -32,17 +32,17 @@
   },
   "about": {
     "title": "Professional Profile",
-    "text": "I am a Senior Software & AI Product Engineer focused on turning unstable foundation models into fast, reliable products users actually pay for. By pairing decoupled Ports & Adapters architecture with practical product execution, I enable teams to swap AI providers in hours, control token and media generation costs, and deliver responsive experiences that feel native from mobile to desktop.",
+    "text": "I'm a software engineer who enjoys building digital products and AI tools that are fast, helpful, and pleasant to use. I care about both sides of a product: interfaces that feel natural from mobile to desktop, and clean backends that make it easy to adapt AI models and keep usage costs predictable.",
     "specialties": [
-      "Multimodal AI Systems: Multi-model image, video, voice & Hybrid RAG orchestration (OpenRouter, OpenAI, Gemini)",
-      "AI FinOps & Reliability: Pre-reserved budget guardrails, capability validation, async job polling & Vision QA loops",
-      "Adaptive Product UX: Mobile-first native-style interfaces, progressive disclosure & real-time media playback",
-      "Decoupled Architecture: Hexagonal (Ports & Adapters), Next.js, NestJS, PostgreSQL & Redis for high-concurrency scale"
+      "AI Workflows: Practical integrations with text, image, voice, and search across models like OpenAI, Gemini, and OpenRouter",
+      "Reliability & Costs: Clear budget limits, input checks, background job handling, and automated output reviews",
+      "User Experience: Mobile-first interfaces, clean layouts, and smooth real-time media playback",
+      "Maintainable Backends: Modular codebases with Next.js, NestJS, PostgreSQL, and Redis built to grow without friction"
     ]
   },
   "experience": {
     "title": "Professional Experience",
-    "description": "Proven track record taking AI-native products, multi-platform apps, and mission-critical backends from zero to production.",
+    "description": "Teams and products I've worked with over the last few years, building web apps, mobile experiences, and AI-powered tools.",
     "entries": [
       {
         "period": "Jun 2026 - Present",
@@ -255,7 +255,7 @@
   },
   "projects": {
     "title": "Featured Projects",
-    "description": "Production-ready AI systems and high-concurrency products combining clean architecture with measurable business impact.",
+    "description": "A selection of products and experiments I've built, from AI tools and automations to web and mobile apps.",
     "projects": [
       {
         "title": "DriftZero Studio - Multimodal AI Ad Pipeline",
@@ -347,8 +347,8 @@
   "contact": {
     "title": "Contact",
     "card": {
-      "title": "Let's ship AI products that scale",
-      "description": "Open to senior AI product engineering, multimodal GenAI systems, and high-growth Fullstack teams."
+      "title": "Let's build something useful together",
+      "description": "Open to Full Stack and AI Product Engineering roles, interesting freelance projects, or product collaborations."
     },
     "form": {
       "button": {
@@ -392,15 +392,15 @@
   },
   "chat": {
     "launcher": {
-      "label": "Ask my AI Twin",
+      "label": "Ask my AI Assistant",
       "badge": "AI",
       "open": "Launch AI Assistant"
     },
     "panel": {
-      "eyebrow": "Agentic Portfolio",
+      "eyebrow": "Portfolio Assistant",
       "title": "Williams' AI Assistant",
-      "description": "Ask about Williams' multimodal AI pipelines, FinOps cost control, mobile-first UX craft, and production systems.",
-      "disclaimer": "Trained on Williams' engineering background and shipped projects. For hiring or collaborations, I can connect you directly.",
+      "description": "Ask about Williams' projects, how he builds web and mobile apps, or how he integrates AI in practical ways.",
+      "disclaimer": "Based on Williams' background and shipped projects. For hiring or collaborations, I can help connect you directly.",
       "emptyState": "There are no messages yet. Try one of these prompts.",
       "thinking": "Consulting the portfolio..."
     },
@@ -409,21 +409,21 @@
       "user": "You"
     },
     "input": {
-      "placeholder": "Ask about multimodal AI, mobile UX, architecture, or projects...",
+      "placeholder": "Ask about AI projects, mobile UX, tech stack, or experience...",
       "send": "Send",
       "stop": "Stop",
       "clear": "Clear"
     },
     "prompts": {
-      "title": "Strategic insights",
+      "title": "Suggested questions",
       "items": [
-        "How does Williams prevent visual drift and control AI media costs in DriftZero Studio?",
-        "How does he design complex AI studios that feel native on both desktop and mobile?",
-        "How does Williams use decoupled architecture to swap AI providers quickly in production?",
-        "What measurable impact has he delivered across Voice AI, Hybrid RAG, and high-concurrency apps?"
+        "How does Williams keep AI media costs and visual quality under control in DriftZero Studio?",
+        "How does he design AI tools that feel comfortable on both desktop and mobile?",
+        "How does he structure backends so it's easy to switch AI providers later?",
+        "What kind of real-world results has he shipped with Voice AI, search, and web apps?"
       ]
     },
-    "welcome": "Hello. I am Williams Mata's portfolio assistant. Ask me about his multimodal GenAI pipelines, DriftZero Studio, mobile-first product engineering, or production systems.",
+    "welcome": "Hi! I'm Williams Mata's portfolio assistant. Feel free to ask about his AI projects, DriftZero Studio, web and mobile work, or experience.",
     "errors": {
       "generic": "Could not complete the response. Please try again.",
       "rateLimit": "You have temporarily reached the chat limit. Please try again later.",

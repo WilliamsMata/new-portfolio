@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "description": "Ingeniero de Software y Producto de IA especializado en pipelines multimodales de IA Generativa (imagen, video, voz, RAG), backends resilientes e interfaces mobile-first."
+    "description": "Ingeniero de Software y Producto de IA. Construyo aplicaciones web y móviles, backends confiables y herramientas prácticas con IA."
   },
   "header": {
     "home": "Inicio",
@@ -21,9 +21,9 @@
       "developer": "Ingeniero de Software y Producto de IA"
     },
     "description": {
-      "first": "Desarrollo productos de IA en producción con",
-      "highlight": "orquestación multimodal, control de costos FinOps y UX adaptativa,",
-      "second": "respaldados por una arquitectura de software limpia y desacoplada."
+      "first": "Construyo productos web, móviles y con IA enfocados en",
+      "highlight": "una buena experiencia de usuario, código confiable y costos claros,",
+      "second": "pensados para funcionar bien en el día a día."
     },
     "resume": {
       "title": "Descargar CV",
@@ -32,17 +32,17 @@
   },
   "about": {
     "title": "Perfil Profesional",
-    "text": "Soy un Ingeniero Senior de Software y Producto de IA enfocado en transformar modelos fundacionales inestables en productos rápidos, confiables y rentables. Al combinar una arquitectura desacoplada de Puertos y Adaptadores con ejecución práctica de producto, permito que los equipos intercambien proveedores de IA en horas, controlen costos de tokens y generación multimedia, y entreguen experiencias responsivas que se sienten nativas desde móvil hasta escritorio.",
+    "text": "Soy ingeniero de software y me gusta crear productos digitales y herramientas con IA que sean rápidos, útiles y agradables de usar. Cuido tanto lo que se ve en pantalla —desde el móvil hasta el escritorio— como lo que corre por detrás, manteniendo el código ordenado para poder cambiar de modelos de IA sin complicaciones y tener los costos bajo control.",
     "specialties": [
-      "Sistemas de IA Multimodal: Orquestación multimodelo de imagen, video, voz y Hybrid RAG (OpenRouter, OpenAI, Gemini)",
-      "AI FinOps y Confiabilidad: Guardrails con pre-reserva de presupuesto, validación de capacidades, polling asíncrono y Vision QA",
-      "UX Adaptativa de Producto: Interfaces mobile-first de estilo nativo, divulgación progresiva y reproducción multimedia fluida",
-      "Arquitectura Desacoplada: Hexagonal (Puertos y Adaptadores), Next.js, NestJS, PostgreSQL y Redis para alta concurrencia"
+      "Integración de IA: Flujos prácticos con texto, imagen, voz y búsqueda usando modelos como OpenAI, Gemini y OpenRouter",
+      "Fiabilidad y costos: Límites de presupuesto, validaciones previas, tareas en segundo plano y revisión automática de resultados",
+      "Experiencia de usuario: Interfaces pensadas primero para móvil, diseño limpio y reproducción fluida de contenido",
+      "Backends mantenibles: Proyectos ordenados con Next.js, NestJS, PostgreSQL y Redis preparados para crecer sin fricción"
     ]
   },
   "experience": {
     "title": "Experiencia Profesional",
-    "description": "Trayectoria comprobada llevando productos nativos de IA, aplicaciones multiplataforma y backends críticos de cero a producción.",
+    "description": "Equipos y proyectos con los que he trabajado en los últimos años construyendo aplicaciones web, móviles y herramientas con IA.",
     "entries": [
       {
         "period": "Jun 2026 - Actualidad",
@@ -255,7 +255,7 @@
   },
   "projects": {
     "title": "Proyectos Destacados",
-    "description": "Sistemas de IA listos para producción y productos de alta concurrencia que combinan arquitectura limpia con impacto medible en el negocio.",
+    "description": "Una selección de productos y experimentos que he desarrollado, desde herramientas con IA hasta aplicaciones web y móviles.",
     "projects": [
       {
         "title": "DriftZero Studio - Pipeline Multimodal de Anuncios IA",
@@ -347,8 +347,8 @@
   "contact": {
     "title": "Contacto",
     "card": {
-      "title": "Construyamos productos de IA que escalen",
-      "description": "Disponible para posiciones senior de ingeniería de producto con IA, sistemas GenAI multimodales y equipos Fullstack de alto crecimiento."
+      "title": "¿Construimos algo útil juntos?",
+      "description": "Abierto a oportunidades como Full Stack o AI Product Engineer, proyectos freelance interesantes y colaboraciones de producto."
     },
     "form": {
       "button": {
@@ -392,15 +392,15 @@
   },
   "chat": {
     "launcher": {
-      "label": "Pregunta a mi Gemelo IA",
+      "label": "Pregunta a mi asistente",
       "badge": "IA",
       "open": "Abrir Asistente IA"
     },
     "panel": {
-      "eyebrow": "Portafolio Agéntico",
+      "eyebrow": "Asistente del Portafolio",
       "title": "Asistente IA de Williams",
-      "description": "Consulta sobre sus pipelines de IA multimodal, control de costos FinOps, UX mobile-first y sistemas en producción.",
-      "disclaimer": "Entrenado con la trayectoria y proyectos reales de Williams. Para oportunidades laborales o colaboraciones, puedo conectarte directamente.",
+      "description": "Pregunta sobre los proyectos de Williams, cómo desarrolla apps web y móviles o cómo integra la IA de forma práctica.",
+      "disclaimer": "Basado en la trayectoria y proyectos reales de Williams. Para oportunidades laborales o colaboraciones, puedo conectarte directamente.",
       "emptyState": "Aún no hay mensajes. Prueba con una de estas preguntas.",
       "thinking": "Consultando el portafolio..."
     },
@@ -409,21 +409,21 @@
       "user": "Tú"
     },
     "input": {
-      "placeholder": "Pregunta sobre IA multimodal, UX móvil, arquitectura o proyectos...",
+      "placeholder": "Pregunta sobre proyectos con IA, UX móvil, stack o experiencia...",
       "send": "Enviar",
       "stop": "Detener",
       "clear": "Limpiar"
     },
     "prompts": {
-      "title": "Insights estratégicos",
+      "title": "Preguntas sugeridas",
       "items": [
-        "¿Cómo evita Williams el drift visual y controla los costos multimedia en DriftZero Studio?",
-        "¿Cómo diseña estudios de IA complejos que se sientan nativos tanto en escritorio como en móvil?",
-        "¿Cómo aplica Williams arquitectura desacoplada para cambiar proveedores de IA rápidamente en producción?",
-        "¿Qué impacto medible ha logrado en sistemas de Voz IA, Hybrid RAG y apps de alta concurrencia?"
+        "¿Cómo mantiene Williams bajo control los costos y la calidad visual en DriftZero Studio?",
+        "¿Cómo diseña herramientas con IA que se sientan cómodas tanto en móvil como en escritorio?",
+        "¿Cómo organiza el backend para poder cambiar de proveedor de IA fácilmente?",
+        "¿Qué tipo de proyectos reales ha desarrollado con voz, búsqueda y aplicaciones web?"
       ]
     },
-    "welcome": "Hola. Soy el asistente del portafolio de Williams Mata. Pregúntame sobre sus pipelines multimodales de IA generativa, DriftZero Studio, ingeniería mobile-first o sus sistemas en producción.",
+    "welcome": "¡Hola! Soy el asistente del portafolio de Williams Mata. Pregúntame sobre sus proyectos con IA, DriftZero Studio, desarrollo web y móvil o su experiencia.",
     "errors": {
       "generic": "No se pudo completar la respuesta. Por favor, inténtalo de nuevo.",
       "rateLimit": "Has alcanzado temporalmente el límite del chat. Inténtalo más tarde.",
